@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bluedrop.abdell.dev/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/es/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/fr/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/de/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/it/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/pt/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/es/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/fr/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/de/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/it/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bluedrop.abdell.dev/pt/privacy/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluedrop.abdell.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluedrop.abdell.dev/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluedrop.abdell.dev/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluedrop.abdell.dev/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluedrop.abdell.dev/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluedrop.abdell.dev/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluedrop.abdell.dev/privacy/"/>
+  </url>
+</urlset>
